@@ -7,7 +7,7 @@
 ## Tools and contributions
 
 I used ChatGPT and Replit Agent to help plan the interface, develop and revise code, diagnose preview and routing problems, prepare documentation, and check parts of the recommendation logic. ChatGPT's image-generation/editing feature helped isolate clothing and accessory references from screenshots. Some obscured image areas were reconstructed.
-
+I used ChatGPT in Codex to help review my checkpoint materials and draft my final documents and presentation text. 
 ## Representative prompts and revisions
 
 | Prompt excerpt or close paraphrase | Contribution | My subsequent direction |
